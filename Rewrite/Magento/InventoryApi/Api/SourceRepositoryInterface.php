@@ -37,7 +37,7 @@ class SourceRepositoryInterface implements \Magento\InventoryApi\Api\SourceRepos
     /**
      * @inheritdoc
      */
-    public function getList(SearchCriteriaInterface $searchCriteria = null): SourceSearchResultsInterface
+    public function getList(?SearchCriteriaInterface $searchCriteria = null): SourceSearchResultsInterface
     {
         return [];
     }
